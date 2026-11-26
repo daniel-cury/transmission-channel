@@ -4,7 +4,7 @@ Final project for the **Information Theory and Applications (ITA)** course at To
 
 The project simulates a complete digital communication chain, using handwritten digits from the MNIST dataset as the information source. A convolutional neural network (CNN) then measures how the transmission parameters affect automatic digit recognition at the receiver.
 
-![System block diagram](results/figures/fig1.png)
+![System block diagram](results/figures/block_diagram.jpg)
 
 ```
 Image → Huffman (source coding) → Repetition code R_N (channel coding) → 4-QAM modulation
