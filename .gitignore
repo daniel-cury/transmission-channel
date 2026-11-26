@@ -1,0 +1,29 @@
+# MNIST dataset — never commit it (see README for how to download it)
+data/
+MNIST/
+*.npz
+*-ubyte
+*-ubyte.gz
+*.idx1-ubyte
+*.idx3-ubyte
+
+# Trained models
+*.keras
+*.h5
+
+# Python / Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# OS / editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/

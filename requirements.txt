@@ -1,0 +1,5 @@
+numpy
+matplotlib
+tensorflow>=2.16
+dahuffman
+jupyter
